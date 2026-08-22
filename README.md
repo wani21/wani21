@@ -14,16 +14,7 @@ Currently focused on:
 
 ## Projects
 
-### Nexora ERP
-Enterprise Asset & Resource Management System
 
-- Spring Boot
-- PostgreSQL
-- Next.js
-- JWT Authentication
-- Role Based Access Control
-
----
 
 ### GastroLens AI
 AI system for gastrointestinal disease detection from endoscopic images using deep learning.
